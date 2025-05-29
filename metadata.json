@@ -1,0 +1,5 @@
+{
+  "name": "BlogCorp Platform",
+  "description": "A React-based BlogCorp application for companies and admins to manage and read articles, featuring light/dark themes and a comment section.",
+  "requestFramePermissions": []
+}
