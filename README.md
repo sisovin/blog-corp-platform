@@ -69,7 +69,7 @@ npm run preview
    ```bash
    npm run dev
    ```
-   The application will be available at `http://localhost:5173`
+   The application will be available at `http://localhost:5173` or 'https://blog-corp-platform.vercel.app/'
 
 3. **Build for Production**
    ```bash
